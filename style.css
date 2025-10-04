@@ -1,0 +1,258 @@
+@font-face {
+  font-family: sf pro bold;
+  src: url(./fonts/sf-pro-text_bold.woff);
+}
+@font-face {
+  font-family: sf pro semibold;
+  src: url(./fonts/sf-pro-display_semibold.woff2);
+}
+@font-face {
+  font-family: sf pro regular;
+  src: url(./fonts/sf-pro-display_regular.woff2);
+}
+/* @font-face {
+    font-family: sf-pro-light;
+    src: url(./fonts/sf-pro-icons_light.woff2);
+} */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+  color: #fff;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+#main {
+  height: fit-content;
+  width: 100%;
+  background-color: black;
+}
+/* Navbar */
+#nav {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  background-color: #181818ea;
+  backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 23px;
+  padding: 13px;
+}
+#nav h4 {
+  font-size: 15px;
+  color: #dadada;
+  font-weight: 100;
+  font-family: sf pro regular;
+}
+/* Hero */
+#hero {
+  height: fit-content;
+  width: 100%;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+/* h-section-1 */
+#h-section-1 {
+  height: 80vh;
+  width: 100%;
+  background-color: #000000;
+  text-align: center;
+  padding: 80px 0px;
+  background-image: url(./images/iphone-17-pic-1.jpg);
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+#h-section-1 h1 {
+  font-size: 50px;
+  font-family: sf pro bold;
+  color: #f5f5f7;
+}
+#h-section-1 h3 {
+  font-size: 30px;
+  font-family: sf pro semibold;
+  color: #f5f5f7;
+}
+.button {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+.button button {
+  padding: 14px 25px;
+  border-radius: 50px;
+  border: none;
+  font-size: 17px;
+  font-family: sf pro regular;
+}
+.button .b1 {
+  background-color: #0071e3;
+  color: #f5f5f7;
+}
+.button .b2 {
+  background-color: transparent;
+  border: 1px solid #0071e3;
+  color: #0071e3;
+}
+.button .b2:hover {
+  background-color: #0071e3;
+  color: #f5f5f7;
+}
+/* #h-section-2 */
+#h-section-2 {
+  height: 70vh;
+  width: 100%;
+  /* background-color: #F5F5F7; */
+  background-color: red;
+  background-image: url(./images/iphone-17-pic-2.jpeg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  text-align: center;
+  padding: 50px 0px;
+}
+#h-section-2 h1 {
+  font-size: 50px;
+  font-family: sf pro semibold;
+  color: #1d1d1f;
+  font-weight: 100;
+}
+#h-section-2 h3 {
+  font-size: 28px;
+  font-family: sf pro regular;
+  color: #1d1d1f;
+  font-weight: 200;
+}
+/* #h-section-2 */
+#h-section-3 {
+  height: 70vh;
+  width: 100%;
+  background-image: url(./images/iphone-17-pic-3.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  text-align: center;
+  padding: 50px 0px;
+}
+#h-section-3 h1 {
+  font-size: 50px;
+  font-family: sf pro semibold;
+  color: #1d1d1f;
+  font-weight: 100;
+}
+#h-section-3 h3 {
+  font-size: 28px;
+  font-family: sf pro regular;
+  color: #1d1d1f;
+  font-weight: 200;
+}
+/* Product */
+#products {
+  height: fit-content;
+  width: 100%;
+  background-color: #fff;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: auto;
+  gap: 13px;
+  padding: 13px;
+}
+#p1,
+#p2,
+#p3,
+#p4,
+#p5,
+#p6 {
+  height: 70vh;
+  width: 100%;
+  text-align: center;
+  padding: 50px 0px;
+}
+.product-button {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+.product-button button {
+  padding: 9px 15px;
+  border-radius: 50px;
+  border: none;
+  font-size: 17px;
+  font-family: sf pro regular;
+}
+.product-b1 {
+  background-color: #0071e3;
+  color: #f5f5f7;
+}
+.product-button .product-b2 {
+  background-color: transparent;
+  color: #0071e3;
+  border: 1px solid #0071e3;
+}
+.product-b2:hover {
+  background-color: #0071e3;
+  color: #f5f5f7;
+}
+.product {
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+.product h1,
+h1 > i,
+span {
+  font-size: 35px;
+  font-family: sf pro semibold;
+  color: #1d1d1f;
+  font-weight: 100;
+  margin-bottom: 6px;
+}
+.product h3 {
+  font-size: 22px;
+  font-family: sf pro regular;
+  color: #1d1d1f;
+  font-weight: 200;
+}
+/* p1  */
+#p1 h1 span {
+  font-family: sf pro regular;
+}
+#p1 {
+  background-image: url(./images/apple_watch.jpg);
+  background-color: #f5f5f7;
+}
+/* p2 */
+#p2 {
+  background-color: #f5f5f7;
+  background-image: url(./images/airpodspro.jpg);
+}
+/* p3 */
+#p3 {
+  background-image: url(./images/macbook.jpeg);
+  background-size: cover;
+}
+/* p4 */
+#p4 {
+  background-image: url(./images/tablet.jpeg);
+  background-size: cover;
+}
+#p5 {
+  background-image: url(./images/iphone_tradein.jpg);
+  background-size: cover;
+}
+#p6 {
+  background-image: url(./images/apple-card.jpeg);
+  background-size: cover;
+}
